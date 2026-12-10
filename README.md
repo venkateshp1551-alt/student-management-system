@@ -1,18 +1,16 @@
-# EduSync – Student Management System
-React + Vite. Runs instantly with demo data; Supabase/PostgreSQL schema included.
+# React + Vite
 
-## Run
-    npm install
-    npm run dev
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Demo logins
-Admin admin@edusync.com / admin123 · Faculty faculty@edusync.com / faculty123 · Student student@edusync.com / student123
+Currently, two official plugins are available:
 
-## Who built what
-- Venki (Frontend): src/App.jsx, src/components.jsx, src/pages/Public.jsx, src/styles.css
-- Raghu (Database & Admin): supabase/schema.sql, src/supabase.js, src/pages/Admin.jsx
-- Pavan Naik (Attendance): src/pages/Faculty.jsx
-- Pavan Desai (Student & Analytics): src/pages/Student.jsx
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Connecting Supabase
-Run supabase/schema.sql, copy .env.example to .env, then swap the calls in src/store.jsx for supabase queries.
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
