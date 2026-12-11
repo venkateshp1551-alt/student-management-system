@@ -81,7 +81,7 @@ button {
 
 .nav-item:hover,
 .nav-item.active {
-  background: #3730a3;
+  background: #170871;
   color: white;
 }
 
@@ -174,7 +174,7 @@ button {
   position: absolute;
   width: 7px;
   height: 7px;
-  background: #ef4444;
+  background: #32096a;
   border-radius: 50%;
   top: 0;
   right: 0;
