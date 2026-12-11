@@ -5,7 +5,7 @@ export function Landing({ onLogin }) {
   return (
     <div className="landing">
       <header className="nav"><b className="logo">Edu<span>Sync</span></b><span className="grow" /><button className="btn" onClick={onLogin}>Login</button></header>
-      <section className="hero"><h1>One platform for every campus workflow</h1>
+      <section className="hero"><span className="hero-eyebrow">Your campus, connected</span><h1>One platform for every campus workflow</h1>
         <p>EduSync is a student management system for admins, faculty and students.</p>
         <button className="btn big" onClick={onLogin}>Get Started</button></section>
       <section className="grid">{FEATS.map(([i, t, d]) => <div className="feat" key={t}><span>{i}</span><h3>{t}</h3><p>{d}</p></div>)}</section>
